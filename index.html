@@ -159,7 +159,7 @@ a{color:inherit}svg,img{display:block;max-width:100%}[hidden]{display:none!impor
   </div>
   <div class="di"><a class="btn" href="#nhan" id="di">Nhận lộc</a></div>
   <div class="hai">
-    <div><h3>Cách nhận và dùng thẻ</h3><ol><li>Điền form bên dưới. Mỗi người nhận 1 thẻ.</li><li>Nhận số thẻ riêng qua email.</li><li>Gọi hotline <a href="tel:+84931014848">093 101 4848</a> (Ms. Quyên) để đăng ký khóa học và báo số thẻ.</li></ol></div>
+    <div><h3>Cách nhận và dùng thẻ</h3><ol><li>Điền form bên dưới. Mỗi người nhận 1 thẻ.</li><li>Nhận Code Lì Xì riêng qua email.</li><li>Gọi hotline <a href="tel:+84931014848">093 101 4848</a> (Ms. Quyên) để đăng ký khóa học và báo Code Lì Xì.</li></ol></div>
     <div><h3>Điều kiện sử dụng</h3><ul><li>Dùng 1 lần cho 1 chương trình đào tạo Trainer.</li><li>Trừ trên mức phí phổ thông (giá Public), đã gồm VAT.</li><li>Không áp dụng chung với ưu đãi khác hoặc voucher.</li><li>Hoàn tất 100% phí còn lại đến hết ngày <b>22/01/2027</b>.</li></ul></div>
   </div>
 </div></section>
@@ -365,7 +365,7 @@ F.addEventListener('submit', async e => {
     catch { loi('gui', 'Chưa gửi được. Kiểm tra mạng rồi bấm lại, hoặc gọi 093 101 4848.'); return; }
     finally { $('gui').disabled = false; $('gui').textContent = 'Nhận lộc'; } }
   $('cam').textContent = 'Chúc mừng năm mới, ' + du.ten.split(/\s+/).pop();
-  $('tiep').textContent = GUI_VE ? 'SUCCESS Academy sẽ gửi số thẻ qua email của Anh/Chị. Khi đăng ký khóa học, Anh/Chị báo số thẻ và hoàn tất phí còn lại đến hết ngày 22/01/2027.' : 'Bản demo: thông tin chưa được gửi đi đâu. Khi chạy thật, SUCCESS Academy gửi số thẻ qua email của Anh/Chị.';
+  $('tiep').textContent = GUI_VE ? 'SUCCESS Academy sẽ gửi Code Lì Xì qua email của Anh/Chị. Khi đăng ký khóa học, Anh/Chị báo Code Lì Xì và hoàn tất phí còn lại đến hết ngày 22/01/2027.' : 'Bản demo: thông tin chưa được gửi đi đâu. Khi chạy thật, SUCCESS Academy gửi Code Lì Xì qua email của Anh/Chị.';
   $('nhac').textContent = 'Lì xì Phúc Lộc đã về tay Anh/Chị.'; F.hidden = true; $('xong').hidden = false; $('xong').focus({ preventScroll: true }); F.reset(); $('xong').scrollIntoView({ block: 'center', behavior: giam ? 'auto' : 'smooth' });
   await cho(350); no(...giua($('xong'), .2), nho ? 80 : 150, nho ? 760 : 1000); mung();
 });
